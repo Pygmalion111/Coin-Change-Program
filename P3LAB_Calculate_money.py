@@ -1,5 +1,3 @@
-# Deria Yepes
-# 03/01/2026
 # Coin Change Program
 # This program calculates the most efficient number of dollars and coins
 # needed to make a given amount of money.
@@ -56,4 +54,5 @@ elif nickels > 1:
 if pennies == 1:
     print("1 penny")
 elif pennies > 1:
+
     print(f"{pennies} pennies")
